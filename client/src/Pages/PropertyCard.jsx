@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 export default function PropertyCard({ property, favorites, setFavorites }) {
   const isFav = favorites.some((item) => item.id === property.id);
 

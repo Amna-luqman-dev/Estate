@@ -36,11 +36,7 @@ export default function Home({ properties, favorites, setFavorites }) {
 
             <PropertyCard
               key={item.id}
-              id={item.id}
-              image={item.image}
-              title={item.title}
-              price={item.price}
-              location={item.location}
+              property={item}
               favorites={favorites}
               setFavorites={setFavorites}
             />
